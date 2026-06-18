@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Surprise ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<section id="passwordScreen" class="screen active">
+
+    <div class="card">
+
+        <h1>🔐 A Surprise Is Waiting</h1>
+
+        <p>Enter Your Secret Code ❤️</p>
+
+        <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter Password">
+
+        <button onclick="checkPassword()">
+            Unlock ❤️
+        </button>
+
+        <p id="errorText"></p>
+
+    </div>
+
+</section>
+
+<!-- WELCOME SCREEN -->
+
+<section id="welcomeScreen" class="screen">
+
+    <div class="centerBox">
+
+        <h1 id="welcomeName"></h1>
+
+        <p id="welcomeText"></p>
+
+        <button onclick="showStickers()">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- STICKER SCREEN -->
+
+<section id="stickerScreen" class="screen">
+
+    <h1>🧸 A Few Cute Things For You</h1>
+
+    <div class="stickerGrid">
+
+        <div class="sticker">💕 Sending Love</div>
+
+        <div class="sticker">🌸 Smile Please</div>
+
+        <div class="sticker">🧸 Save Me A Hug</div>
+
+        <div class="sticker">🥺 Missing You</div>
+
+        <div class="sticker">✨ Stay Happy</div>
+
+        <div class="sticker">❤️ One More Hug</div>
+
+    </div>
+
+    <button onclick="showCamera()">
+        Continue 📸
+    </button>
+
+</section>
+
+<!-- CAMERA SCREEN -->
+
+<section id="cameraScreen" class="screen">
+
+    <h1>📸 Click The Camera</h1>
+
+    <p>I Saved These For You ❤️</p>
+
+    <div
+    class="cameraButton"
+    onclick="showPhoto()">
+        📷
+    </div>
+
+    <img
+    id="photoDisplay"
+    class="hiddenPhoto">
+
+    <button
+    id="photoContinue"
+    onclick="showFlower()">
+        Continue 🌸
+    </button>
+
+</section>
+
+<!-- FLOWER SCREEN -->
+
+<section id="flowerScreen" class="screen">
+
+    <h1>🌸 Touch The Flower</h1>
+
+    <p>A little surprise is hidden inside</p>
+
+    <div
+    class="flower"
+    onclick="flowerExplosion()">
+        🌹
+    </div>
+
+    <button
+    id="flowerContinue"
+    onclick="showMusic()">
+        Continue 🎵
+    </button>
+
+</section>
+
+<!-- MUSIC SCREEN -->
+
+<section id="musicScreen" class="screen">
+
+    <h1>🎵 Play Music</h1>
+
+    <p>Put on your headphones ❤️</p>
+
+    <audio
+    id="musicPlayer"
+    controls>
+    </audio>
+
+    <button onclick="showLetter()">
+        Continue 💌
+    </button>
+
+</section>
+
+<!-- LETTER SCREEN -->
+
+<section id="letterScreen" class="screen">
+
+    <div id="hearts"></div>
+
+    <div class="letterCard">
+
+        <h1 id="letterName"></h1>
+
+        <p id="letterText"></p>
+
+    </div>
+
+    <div class="finalText">
+
+        Thank you for visiting this little corner made just for you ❤️
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
